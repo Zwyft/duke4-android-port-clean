@@ -1,0 +1,14 @@
+class UWindowSmallOKButton extends UWindowSmallCloseButton;
+
+var localized string OKText;
+
+function Created()
+{
+	Super.Created();
+	SetText(OKText);
+}
+
+DefaultProperties
+{
+	OKText="OK"
+}

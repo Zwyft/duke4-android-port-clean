@@ -1,0 +1,41 @@
+class dnDukePiss extends SoftParticleSystem;
+
+DefaultProperties
+{
+	DrawScale=0.5
+	Style=STY_Translucent
+	UseLines=true
+	Connected=true
+	LineEndWidth=0.3
+	LineStartWidth=0.3
+	LineEndColor=(R=202,G=199,B=132)
+	LineStartColor=(R=202,G=199,B=132)
+	Bounce=true
+	BounceElasticity=0.3
+	InitialAcceleration=(X=0,Y=10,Z=10)
+	InitialVelocity=(X=0,Y=100,Z=100)
+	MaxVelocityVariance=(X=2,Y=10,Z=2)
+	ParticlesCollideWithWorld=true
+	RealtimeVelocityVariance=(X=2,Y=5,Z=2)
+	RelativeLocation=false
+	RelativeRotation=false
+	Lifetime=1
+	LifetimeVariance=0.02
+	MaximumParticles=4000
+	RelativeSpawn=true
+	SpawnNumber=1
+	SpawnPeriod=0.0
+	AlphaEnd=0.01
+	AlphaStart=1.0
+	AlphaVariance=0.1
+	DrawScaleVariance=0.07
+	EndDrawScale=0.3
+	StartDrawScale=0.01
+	Textures(0)=texture't_generic.rain.genrain6RC'
+	UseZoneTerminalVelocity=true
+	Enabled=true
+	CollisionHeight=0
+	CollisionRadius=0
+	Mass=100
+
+}

@@ -1,0 +1,37 @@
+//=============================================================================
+// dnFreezeRayFX_MainStream_Shrunk
+// Created by: Futuretime23
+// Created on: 8/2/2022
+//
+// Changelog:
+//	   10/25/2022 - Added file
+//=============================================================================
+class dnFreezeRayFX_MainStream_Shrunk extends dnFreezeRayFX;
+
+#exec OBJ LOAD FILE=..\Textures\t_generic.dtx
+
+DefaultProperties
+{
+     Enabled=False
+     SpawnPeriod=0.025000
+     Lifetime=0.750000
+     RelativeSpawn=True
+     InitialVelocity=(X=512.000000,Z=0.000000)
+     InitialAcceleration=(Z=-256.000000)
+     MaxVelocityVariance=(X=0.000000,Y=32.000000,Z=32.000000)
+     Bounce=True
+     DieOnBounce=True
+     ParticlesCollideWithWorld=True
+     UseZoneGravity=False
+     Textures(0)=Texture't_firefx.icespray2.iceshardC3RC'
+     StartDrawScale=0.012500
+     EndDrawScale=0.156250
+     RotationVariance=65535.000000
+     RotationVelocityMaxVariance=2.000000
+     UpdateWhenNotVisible=True
+     TriggerOnSpawn=False
+     CollisionRadius=0.000000
+     CollisionHeight=0.000000
+     Style=STY_Translucent
+     bUnlit=True
+}

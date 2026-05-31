@@ -1,0 +1,109 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 22,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "template-base",
+      "hidden": true,
+      "binaryDir": "${sourceDir}/Build/${presetName}",
+	  "architecture": {
+		"value": "Win32"
+	  }
+    },
+    {
+      "name": "template-base-ninja",
+      "hidden": true,
+      "binaryDir": "${sourceDir}/Build/${presetName}"
+    },
+    {
+      "name": "ninja",
+      "displayName": "Ninja",
+      "description": "Configure and generate Ninja project files for all configurations",
+      "generator": "Ninja",
+      "inherits": "template-base-ninja"
+    },
+    {
+      "name": "msvc-17",
+      "displayName": "Visual Studio 2022",
+      "description": "Configure and generate Visual Studio 2022 project files for all configurations",
+      "generator": "Visual Studio 17 2022",
+      "inherits": "template-base"
+    },
+    {
+      "name": "xcode",
+      "displayName": "XCode",
+      "description": "Configure XCode project files for all configurations",
+      "generator": "Xcode",
+      "inherits": "template-base"
+    },
+    {
+      "name": "unix-makefile",
+      "displayName": "Makefile",
+      "description": "Configure and generate Makefile project files for all configurations",
+      "generator": "Unix Makefiles",
+      "inherits": "template-base"
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "ninja-debug",
+      "configurePreset": "ninja",
+      "displayName": "Build ninja-debug",
+      "description": "Build ninja Debug configuration",
+      "configuration": "Debug"
+    },
+    {
+      "name": "ninja-release",
+      "configurePreset": "ninja",
+      "displayName": "Build ninja-release",
+      "description": "Build ninja Release configuration",
+      "configuration": "Release"
+    },
+    {
+      "name": "msvc-17-debug",
+      "configurePreset": "msvc-17",
+      "displayName": "Build msvc-17-debug",
+      "description": "Build msvc-17 Debug configuration",
+      "configuration": "Debug"
+    },
+    {
+      "name": "msvc-17-release",
+      "configurePreset": "msvc-17",
+      "displayName": "Build msvc-17-release",
+      "description": "Build msvc-17 Release configuration",
+      "configuration": "Release"
+    },
+    {
+      "name": "xcode-debug",
+      "configurePreset": "xcode",
+      "displayName": "Build xcode-debug",
+      "description": "Build xcode Debug configuration",
+      "configuration": "Debug"
+    },
+    {
+      "name": "xcode-release",
+      "configurePreset": "xcode",
+      "displayName": "Build xcode-release",
+      "description": "Build xcode Release configuration",
+      "configuration": "Release"
+    },
+    {
+      "name": "unix-makefile-debug",
+      "configurePreset": "unix-makefile",
+      "displayName": "Build unix-makefile-debug",
+      "description": "Build unix-makefile Debug configuration",
+      "configuration": "Debug"
+    },
+    {
+      "name": "unix-makefile-release",
+      "configurePreset": "unix-makefile",
+      "displayName": "Build unix-makefile-release",
+      "description": "Build unix-makefile Release configuration",
+      "configuration": "Release"
+    }
+  ]
+}
